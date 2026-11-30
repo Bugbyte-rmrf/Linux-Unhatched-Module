@@ -82,6 +82,8 @@ To:
 sysadmin@localhost:~/Documents$
 ```
 
+<img width="499" height="33" alt="cd Documents" src="https://github.com/user-attachments/assets/16287f94-a71e-4935-b67c-2ac1a2906e44" />
+
 You have successfully moved into the `Documents` directory.
 
 Remember, you can use `pwd` to confirm your current location:
@@ -118,9 +120,8 @@ cd /
 
 Your terminal prompt may now look like this:
 
-```bash
-sysadmin@localhost:/$
-```
+<img width="499" height="33" alt="cd " src="https://github.com/user-attachments/assets/7f00e9ae-1a80-460b-8e6e-8df48b28a6da" />
+
 
 This means you are currently inside the root directory.
 
@@ -187,9 +188,7 @@ cd /home/sysadmin
 
 Your prompt should change to:
 
-```bash
-sysadmin@localhost:~$
-```
+<img width="499" height="33" alt="cd home sysadmin" src="https://github.com/user-attachments/assets/2779e9bb-8ea5-4a9f-90f6-87b5bf57fb58" />
 
 You can confirm your location with:
 
@@ -199,9 +198,8 @@ pwd
 
 Output:
 
-```text
-/home/sysadmin
-```
+<img width="499" height="33" alt="pwd sysadmin" src="https://github.com/user-attachments/assets/09df32c5-d8ff-49a9-add0-d12020e5fd56" />
+
 
 **Important:** An absolute path always starts from `/`, regardless of your current location.
 
@@ -257,23 +255,15 @@ Let's break it down:
 - `/` separates the directory names.
 - `Art` tells Linux to enter the `Art` directory.
 
-Your terminal prompt may now look like this:
-
-```bash
-sysadmin@localhost:~/Documents/School/Art$
-```
-
 Confirm your location:
 
 ```bash
 pwd
 ```
 
-Output:
+Output will be:
 
-```text
-/home/sysadmin/Documents/School/Art
-```
+<img width="499" height="60" alt="relative" src="https://github.com/user-attachments/assets/1de7173c-1771-4136-bd52-2937cfc2da31" />
 
 Notice that `pwd` displays the full absolute path, even though you used a relative path to get there.
 
@@ -334,9 +324,8 @@ cd ..
 
 Your new location becomes:
 
-```text
-/home/sysadmin/Documents/School
-```
+<img width="492" height="33" alt="cd " src="https://github.com/user-attachments/assets/ffa99a35-7920-45f2-99a4-b607b0fefe34" />
+
 
 You can confirm this using:
 
@@ -421,9 +410,7 @@ cd ~
 
 Your terminal prompt should change to:
 
-```bash
-sysadmin@localhost:~$
-```
+<img width="492" height="33" alt="cd ~" src="https://github.com/user-attachments/assets/a4394990-a769-421f-9dcb-a8b3e0a1c399" />
 
 Confirm your location:
 
