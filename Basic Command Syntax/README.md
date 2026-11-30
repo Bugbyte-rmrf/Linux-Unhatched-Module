@@ -136,18 +136,3 @@ Desktop  Documents  Downloads  Music  Pictures  Public
 ```
 
 The command uses its default behavior because we haven't asked it to do anything differently.
-
-## 7. Key Takeaways
-
-Before moving on, remember these important points:
-
-- **CLI:** A way to interact with a computer by typing commands.
-- **Command:** A program that performs a task when executed.
-- **Terminal:** The application where you enter and execute commands.
-- **Case-sensitive:** Linux distinguishes between uppercase and lowercase letters.
-- **Command syntax:** Most commands follow `command [options] [arguments]`.
-- **Options:** Change how a command behaves.
-- **Arguments:** Tell a command what to work with.
-- **Default behavior:** A command can run without options or arguments.
-
-**Final thought:** Learning Linux starts with understanding how to communicate with the computer through commands. Once you understand the basic command structure, learning more advanced commands becomes much easier.
