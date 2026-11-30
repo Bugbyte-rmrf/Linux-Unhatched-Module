@@ -47,9 +47,7 @@ The `ls` command displays a list of files and folders in your current directory.
 
 For example, you might see:
 
-```text
-Desktop  Documents  Downloads  Music  Pictures  Public  Templates  Videos
-```
+<img width="494" height="37" alt="ls" src="https://github.com/user-attachments/assets/89ee0454-b97c-445f-a0c8-23c6a70026ba" />
 
 This means the current directory contains those folders.
 
@@ -83,6 +81,8 @@ However:
 ```bash
 LS
 ```
+
+<img width="494" height="37" alt="LS" src="https://github.com/user-attachments/assets/9ef53405-ce65-43b7-9831-bebaaf06293d" />
 
 This is different and will generally fail because Linux looks for a command with that exact name.
 
@@ -166,14 +166,7 @@ Here is what each part means:
 
 The command tells Linux to display the contents of the `Documents` directory.
 
-Example output:
-
-```text
-School          alpha-second.txt  food.txt     linux.txt     os.csv
-Work            alpha-third.txt   hello.sh    longfile.txt  people.csv
-adjectives.txt  alpha.txt         hidden.txt  newhome.txt   profile.txt
-alpha-first.txt animals.txt       letters.txt numbers.txt   red.txt
-```
+<img width="496" height="75" alt="ls Documents" src="https://github.com/user-attachments/assets/8aadce59-a86a-4078-915c-3564387f413c" />
 
 The output shows the files and folders located inside `Documents`.
 
@@ -191,9 +184,7 @@ aptitude moo
 
 You may receive this response:
 
-```text
-There are no Easter Eggs in this program.
-```
+<img width="496" height="36" alt="aptitude moo" src="https://github.com/user-attachments/assets/8d6066cf-d418-4eea-aa22-b367d81e2f95" />
 
 In this example:
 
@@ -228,17 +219,7 @@ The `-l` option means **long listing format**. Instead of displaying only file a
 
 Example output:
 
-```text
-total 32
-drwx------ 2 sysadmin sysadmin 4096 Dec 20  2017 Desktop
-drwx------ 4 sysadmin sysadmin 4096 Dec 20  2017 Documents
-drwx------ 2 sysadmin sysadmin 4096 Dec 20  2017 Downloads
-drwx------ 2 sysadmin sysadmin 4096 Dec 20  2017 Music
-drwx------ 2 sysadmin sysadmin 4096 Dec 20  2017 Pictures
-drwx------ 2 sysadmin sysadmin 4096 Dec 20  2017 Public
-drwx------ 2 sysadmin sysadmin 4096 Dec 20  2017 Templates
-drwx------ 2 sysadmin sysadmin 4096 Dec 20  2017 Videos
-```
+<img width="491" height="144" alt="ls -l" src="https://github.com/user-attachments/assets/ac7aa1dc-26be-426f-a8ae-474b34ae6e31" />
 
 Notice that the output now contains more information, including permissions, ownership, file size, and modification date.
 
@@ -265,9 +246,7 @@ ls -r
 
 Output:
 
-```text
-Videos  Templates  Public  Pictures  Music  Downloads  Documents  Desktop
-```
+<img width="493" height="32" alt="ls -r" src="https://github.com/user-attachments/assets/8045b640-6e79-4bb9-939a-c72d84013fd1" />
 
 The results are now displayed in reverse alphabetical order.
 
@@ -297,6 +276,10 @@ You can also write:
 ls -rl
 ```
 
+Output:
+
+<img width="491" height="148" alt="ls -rl" src="https://github.com/user-attachments/assets/391619b7-d534-4451-accf-517fed3c7150" />
+
 For these particular options, all three commands produce the same result.
 
 - `-l` displays information in long listing format.
@@ -312,17 +295,7 @@ ls -l -r
 
 Output:
 
-```text
-total 32
-drwx------ 2 sysadmin sysadmin 4096 Dec 20  2017 Videos
-drwx------ 2 sysadmin sysadmin 4096 Dec 20  2017 Templates
-drwx------ 2 sysadmin sysadmin 4096 Dec 20  2017 Public
-drwx------ 2 sysadmin sysadmin 4096 Dec 20  2017 Pictures
-drwx------ 2 sysadmin sysadmin 4096 Dec 20  2017 Music
-drwx------ 2 sysadmin sysadmin 4096 Dec 20  2017 Downloads
-drwx------ 4 sysadmin sysadmin 4096 Dec 20  2017 Documents
-drwx------ 2 sysadmin sysadmin 4096 Dec 20  2017 Desktop
-```
+<img width="491" height="148" alt="ls -l -r" src="https://github.com/user-attachments/assets/da890a66-53a3-40bf-ace9-25f599d208aa" />
 
 Remember that the order in which options can be combined depends on the command. The examples above demonstrate how these particular `ls` options work.
 
@@ -376,9 +349,7 @@ aptitude -v moo
 
 The output changes:
 
-```text
-There really are no Easter Eggs in this program.
-```
+<img width="499" height="33" alt="aptitude -v moo" src="https://github.com/user-attachments/assets/a0745e0b-f759-4797-986c-a00d7113ea7b" />
 
 The `-v` option stands for **verbose**. It requests a more detailed response.
 
@@ -392,9 +363,7 @@ aptitude -vv moo
 
 Output:
 
-```text
-Didn't I already tell you that there are no Easter Eggs in this program?
-```
+<img width="499" height="33" alt="aptitude -vv moo" src="https://github.com/user-attachments/assets/e969bf9b-ef41-4d21-92f8-65b2e7ce40d2" />
 
 And:
 
@@ -404,9 +373,7 @@ aptitude -vvv moo
 
 Output:
 
-```text
-Stop it!
-```
+<img width="499" height="33" alt="aptitude -vvv moo" src="https://github.com/user-attachments/assets/5e066471-abe6-4c0e-a618-ce4bbc4a09f2" />
 
 Notice that adding more `-v` options changes the program's response.
 
