@@ -74,6 +74,6 @@ To copy a file successfully, you generally need:
 
 Your home directory and the `/tmp` directory are common locations where users typically have permission to create files.
 
-Remember that permissions can vary depending on the system's configuration.
+Remember that permissions can vary depending on the system's configuration..
 
 
